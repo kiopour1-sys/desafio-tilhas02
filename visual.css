@@ -1,0 +1,265 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #f3f6fc;
+  color: #1e293b;
+  line-height: 1.5;
+}
+
+.container-principal {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.painel-cadastro {
+  width: 100%;
+  max-width: 1040px;
+  background-color: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 12px 32px rgba(15, 23, 42, 0.08);
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  overflow: hidden;
+}
+
+.area-formulario {
+  padding: 40px;
+}
+
+.cabecalho-form h1 {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 6px;
+}
+
+.descricao-topo {
+  font-size: 0.95rem;
+  color: #64748b;
+  margin-bottom: 24px;
+}
+
+.bloco-campos {
+  border: none;
+}
+
+.titulo-secao {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #1d4ed8;
+  margin-bottom: 16px;
+}
+
+.campo-item {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 16px;
+}
+
+.campo-item label {
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: #334155;
+  margin-bottom: 6px;
+}
+
+.campo-item input,
+.campo-item select {
+  width: 100%;
+  padding: 11px 14px;
+  font-family: inherit;
+  font-size: 0.95rem;
+  color: #0f172a;
+  background-color: #f8fafc;
+  border: 1.5px solid #cbd5e1;
+  border-radius: 8px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.campo-item input:focus,
+.campo-item select:focus {
+  outline: none;
+  border-color: #2563eb;
+  background-color: #ffffff;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.14);
+}
+
+.campo-item input.is-invalid,
+.grupo-aceite input.is-invalid {
+  border-color: #dc2626;
+  background-color: #fef2f2;
+}
+
+.msg-erro {
+  min-height: 18px;
+  font-size: 0.78rem;
+  color: #dc2626;
+  margin-top: 4px;
+}
+
+.grupo-aceite {
+  margin-top: 8px;
+  margin-bottom: 16px;
+}
+
+.texto-checkbox {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 0.85rem;
+  color: #475569;
+  cursor: pointer;
+}
+
+.texto-checkbox input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  margin-top: 2px;
+  accent-color: #2563eb;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.texto-checkbox a {
+  color: #2563eb;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.texto-checkbox a:hover {
+  text-decoration: underline;
+}
+
+.aviso-retorno {
+  font-size: 0.9rem;
+  font-weight: 500;
+  margin-bottom: 16px;
+  min-height: 20px;
+}
+
+.aviso-retorno.error {
+  color: #dc2626;
+}
+
+.aviso-retorno.success {
+  color: #15803d;
+}
+
+.botoes-acao {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.botao {
+  padding: 11px 22px;
+  font-family: inherit;
+  font-size: 0.92rem;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.botao:active {
+  transform: scale(0.99);
+}
+
+.botao-cancelar {
+  background-color: #f1f5f9;
+  color: #334155;
+  border: 1px solid #cbd5e1;
+}
+
+.botao-cancelar:hover {
+  background-color: #e2e8f0;
+}
+
+.botao-enviar {
+  background-color: #2563eb;
+  color: #ffffff;
+  border: none;
+}
+
+.botao-enviar:hover {
+  background-color: #1d4ed8;
+}
+
+.area-visual {
+  background: linear-gradient(160deg, #eff6ff 0%, #dbeafe 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 36px;
+}
+
+.conteudo-marca {
+  text-align: center;
+}
+
+.ilustracao-container {
+  max-width: 260px;
+  margin: 0 auto 24px;
+}
+
+.ilustracao-container svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.marca-trilhas {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.simbolo-logo {
+  color: #2563eb;
+}
+
+.separador-logo {
+  color: #94a3b8;
+  font-weight: 400;
+}
+
+.subtitulo-logo {
+  font-size: 0.9rem;
+  letter-spacing: 0.08em;
+  color: #f97316;
+}
+
+@media (max-width: 820px) {
+  .painel-cadastro {
+    grid-template-columns: 1fr;
+  }
+
+  .area-visual {
+    order: -1;
+    padding: 28px 20px;
+  }
+
+  .area-formulario {
+    padding: 28px 20px;
+  }
+
+  .botoes-acao {
+    flex-direction: column-reverse;
+  }
+
+  .botao {
+    width: 100%;
+  }
+}
